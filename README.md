@@ -23,6 +23,8 @@ Local-managed mode is the default; existing configurations remain valid. In this
 - All `web_fetch` page retrieval uses the shared Chrome. No direct fallback,
   Markdown negotiation, alternate-URL fetch, or automatic `llms.txt` probe.
   `web_search` still uses the configured public search API.
+- Report browser failures instead of silently retrying the same page elsewhere.
+  Use HTTP tools such as `curl` directly for APIs and other engineering tasks.
 - `browser_read` reads the current live tab without navigating. It is provided by
   pi-search when pi-devtools is also loaded. DOM controls remain in `browser_dom`.
 - Browser history includes a separately labeled `assistant` source, alongside
